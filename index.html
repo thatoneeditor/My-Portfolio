@@ -210,16 +210,16 @@ window.SITE = {
 window.PROJECTS = [
   { title: "Shorts edit 1", category: "shorts", description: "", youtube: "eREGr_Fc79o" },
   { title: "Shorts edit 2", category: "shorts", description: "", youtube: "J-JMLvK24FM" },
-  { title: "Shorts edit 3", category: "talking", description: "", youtube: "aNS7jR4Th2A" },
-  { title: "Shorts edit 4", category: "talking", description: "", youtube: "6lnfgFzd8T4" },
-  { title: "Long form sample 1", category: "relevant", description: "", youtube: "iJABqT_qc8E" },
-  { title: "Long form sample 2", category: "relevant", description: "", youtube: "DjMrDkvBcJI" },
-  { title: "Long form sample 3", category: "relevant", description: "", youtube: "BWpSkM7bY8w" },
-  { title: "Long form sample 4", category: "relevant", description: "", youtube: "9CgNmOv5lV4" }
+  { title: "Shorts edit 3", category: "shorts", description: "", youtube: "aNS7jR4Th2A" },
+  { title: "Shorts edit 4", category: "shorts", description: "", youtube: "6lnfgFzd8T4" },
+  { title: "Long form sample 1", category: "long form", description: "", youtube: "iJABqT_qc8E" },
+  { title: "Long form sample 2", category: "long form", description: "", youtube: "DjMrDkvBcJI" },
+  { title: "Long form sample 3", category: "long form", description: "", youtube: "BWpSkM7bY8w" },
+  { title: "Long form sample 4", category: "long form", description: "", youtube: "9CgNmOv5lV4" }
 ];
 
 (() => {
-  const CATS = { shorts: "Shorts", talking: "Talking Head Shorts", relevant: "Relevant Edits" };
+  const CATS = { shorts: "Shorts", long form: "long form" };
   const isV = (p) => p.category === "shorts" || p.category === "talking";
   const $ = (s) => document.querySelector(s);
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
